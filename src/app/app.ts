@@ -27,7 +27,7 @@ this.storeService.getAllProducts()
 .pipe(
   takeUntil(this.destroy$)
 )
-.subscribe(res=>this.products=res.items)
+.subscribe(res=>this.products=res.data.items)
  console.log(this.products) 
   
 }

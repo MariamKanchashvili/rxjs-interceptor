@@ -24,8 +24,14 @@ export interface CategoryResponse{
     data:Category[]
 }
 export interface ProductResponse{
-    
-        items:Product[],
+   data: {
+    currentPage: number;
+    hasMore: boolean;
+    items: Product[];
+    pageSize: number;
+    totalCount: number;
+    totalPages: number;
+  };
  
   
     }
